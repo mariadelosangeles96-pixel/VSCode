@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+        *{
+            box-sizing: border-box;
+        }
+
+        #container{
+            background-color: indianred;
+            display: flex;
+            flex-direction: row;
+            width: 1500px;
+            height: 680px;
+            flex-wrap: wrap;
+            margin: auto;
+            justify-content: center;
+            /*align-content: center;  riñe con el align-self*/
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        #container > div {
+            background-color:cornflowerblue;
+            margin: 20px;
+            padding: 20px;
+            text-align: center;
+            width: 200px;
+            height: 70px;
+            font-size: 20px;
+        }
+
+        #distinto {
+            align-self: flex-end;
+        }
+
+    </Style>
+</head>
+<body>
+    <div id="container">
+        <div>Texto 1</div>
+        <div>Texto 2</div>
+        <div>Texto 3</div>
+        <div>Texto 4</div>
+        <div id="distinto">Texto 5</div>
+        <div>Texto 6</div>
+        <div>Texto 7</div>
+        <div>Texto 8</div>
+        <div>Texto 9</div>
+        <div>Texto 10</div>
+        <div>Texto 11</div>
+        <div>Texto 12</div>
+    </div>
+</body>
+</html>

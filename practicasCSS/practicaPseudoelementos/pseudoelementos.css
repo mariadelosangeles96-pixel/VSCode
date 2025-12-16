@@ -1,0 +1,27 @@
+p::before {
+    content: "Probando: ";
+    font-weight: bold;
+}
+
+p::after {
+    content: "Esto es el after.";
+    font-style: italic;
+    font-weight: bold;
+}
+
+p::first-letter {
+    font-weight: bold;
+    font-family:'Courier New', Courier, monospace;
+    font-size: xx-large;
+    color: palevioletred;
+}
+
+p::selection {
+    background-color: saddlebrown;
+    color: burlywood;
+}
+
+body {
+    margin-left: 20%;
+    margin-right: 20%;
+}

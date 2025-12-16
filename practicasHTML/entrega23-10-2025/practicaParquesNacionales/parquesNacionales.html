@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parques Nacionales</title>
+
+    <Style>
+        header{
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin-bottom: 10px;
+            background-color: #B19CD9;
+            color: #FFFFFF;
+            padding: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        nav a{
+            color: #FFFFFF;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        body{
+            margin: 50px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #F4F0F9;
+            color: #4A3E5C;
+            overflow: scroll;
+        }
+
+        aside{
+            float: left;
+            margin-top: 15px;
+            width: 20%;
+            background-color: #E0BBE4;
+            color: #4A3E5C;
+            padding: 15px;
+            box-sizing: border-box;
+            border-radius: 8px;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+            height: auto;
+        }
+
+        aside h2{
+            color: #FFFFFF;
+            padding-bottom: 5px;
+        }
+
+        ul{
+            padding: 0%;
+            margin-top: 10px;
+            list-style: none;
+        }
+
+        ul li a{
+            color: #4A3E5C;
+            padding: 5px 0;
+        }
+
+        .sections{
+            margin-left: 22%;
+            padding: 15px;
+            box-sizing: border-box;
+        }
+        
+        article{
+            text-indent: 20px;
+            margin-bottom: 40px;
+            background-color: #FFFFFF;
+            border-left: #A7E0B3 5px solid;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+        }
+
+        article h2{
+            color: #B19CD9;
+            margin-top: 0;
+        }
+
+        article img{
+            border: solid 3px #FFD1DC;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        footer{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            padding: 20px;
+            box-sizing: border-box;
+            background-color: #B19CD9;
+            color: #FFFFFF;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+        .footerLeft a {
+            margin-right: 15px;
+            color: #FFFFFF;
+            text-decoration: none;
+            font-weight: 400;
+        }
+        .footerRight h4 {
+            margin: 0;
+            font-size: 14px;
+            color: #F4F0F9;
+        }
+
+        a{
+            color: #B19CD9;
+            text-decoration: none;
+        }
+
+        button{
+            background-color: #A7E0B3;
+            color: #4A3E5C;
+            font-weight: bold;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+    </Style>
+</head>
+<body>
+    <header id="header">
+        <h1>Parques Nacionales de España</h1>
+        <nav>
+            <a href="https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales.html" target="_blank">Parques Nacionales</a> |
+            <a href="https://www.miteco.gob.es/es/ceneam/programas-de-educacion-ambiental/voluntariado-en-parques-nacionales.html#:~:text=Para%20poder%20participar%20en%20el,ser%20abonados%20por%20el%20voluntario." target="_blank">Voluntariado</a> |
+            <a href="https://somosdelprieto.com" target="_blank">Contacto</a>
+        </nav>
+    </header>
+    <aside>
+        <h2>Buscadores</h2>
+        <form action="https://www.google.com/search" method="get" target="_blank">
+            <label for="google-search">Buscar en Google:</label><br>
+            <input type="text" id="google-search" name="q" placeholder="Término de búsqueda">
+            <input type="submit" value="Buscar" style="color: #965c80;">
+        </form>
+        <br>
+        <form action="https://search.yahoo.com/search" method="get" target="_blank">
+            <label for="yahoo-search">Buscar en Yahoo:</label><br>
+            <input type="text" id="yahoo-search" name="p" placeholder="Término de búsqueda">
+            <input type="submit" value="Buscar" style="color: #965c80;">
+        </form>
+        <br>
+        <form action="https://www.bing.com/search" method="get" target="_blank">
+            <label for="bing-search">Buscar en Bing:</label><br>
+            <input type="text" id="bing-search" name="q" placeholder="Término de búsqueda">
+            <input type="submit" value="Buscar" style="color: #965c80;">
+        </form>
+        <br>
+        <form action="https://duckduckgo.com/" method="get" target="_blank">
+            <label for="duckduckgo-search">Buscar en DuckDuckGo:</label><br>
+            <input type="text" id="duckduckgo-search" name="q" placeholder="Término de búsqueda">
+            <input type="submit" value="Buscar" style="color: #965c80;">
+        </form>
+        <br>
+        <h2>Parques Nacionales</h2>
+        <ul>
+            <li><a href="#sierraGredos">Parque Nacional de Sierra de Gredos</a></li>
+            <li><a href="#pirineos">Parque Nacional de Pirineos</a></li>
+            <li><a href="#picosEuropa">Parque Nacional de Picos de Europa</a></li>
+            <li><a href="#ordesaMontePerdido">Parque Nacional de Ordesa y Monte Perdido</a></li>
+            <li><a href="#monfrague">Parque Nacional de Monfragüe</a></li>
+            <li><a href="#aigüestortesSanMauricio">Parque Nacional de Aigüestortes y Lago de San Mauricio</a></li>
+            <li><a href="#redParquesNacionales">Red de Parques Nacionales</a></li>
+        </ul>
+    </aside>
+    <div class="sections">
+        <article>
+            <h2>Información principal</h2>
+            <p>España cuenta con numerosos parques nacionales que son espacios naturales protegidos de alto valor 
+                ecológico y paisajístico, ya que protegen la biodiversidad y ofrecen espacios naturales para el disfrute de todos. 
+                Son considerados las mejores muestras del patrimonio natural español. 
+                La Red de Parques Nacionales se inició en 1918, siendo uno de los países pioneros en Europa 
+                en la protección de la naturaleza.</p>
+        </article>
+        <article>
+            <h2 id="sierraGredos">Sierra de Gredos</h2>
+            <img
+                src="./gredos.jpg"
+                alt="Sierra de Gredos"
+                style="width:300px; height:auto; float:right; margin-right:30px; margin-bottom:30px;margin-left:30px;">  
+            <p>La sierra de Gredos es una sierra perteneciente al sistema Central, en la península ibérica, 
+                situada entre las provincias españolas de Ávila, Cáceres, Madrid y Salamanca. Su máxima altitud se 
+                da en el pico Almanzor a 2592 m sobre el nivel del mar. Gredos es una de las sierras más extensas del 
+                sistema Central y en torno a sus grandes moles graníticas basculan cuatro comunidades autónomas: Castilla y León, 
+                Castilla-La Mancha, Comunidad de Madrid y Extremadura. Se extiende de este a oeste desde San Martín de Valdeiglesias 
+                a Hervás y de norte a sur del valle del Tormes a Rosarito. Las dos vertientes de la sierra presentan fuerte 
+                disimetría entre sí, teniendo la sur un desnivel mucho más acusado. Parte de la sierra está declarada parque 
+                regional de la Sierra de Gredos.<br>Alfonso XIII de España creó en 1905 el Refugio Real de Caza de la sierra de 
+                Gredos para limitar la caza de la cabra montés en la zona y salvar así a la entonces reducida población local.
+                <br>Observamos una variación vegetal, íntimamente relacionada con la altitud a medida que ascendemos; encina, 
+                castaño, aliso, serval, abedul, álamo temblón, sauce, melojo, sustituido en diversas zonas por el pino.</p>
+        </article>
+        <article>
+            <h2 id="pirineos">Pirineos</h2>
+            <img
+                src="./pirineos.png"
+                alt="Pirineos"
+                style="width:300px; height:auto; float:right; margin-right:30px; margin-bottom:30px;margin-left:30px;"> 
+            <p>Los Pirineos son un sistema montañoso situado en el noreste de la península ibérica, que hace de frontera 
+                natural entre Andorra, España y Francia. Se extienden en dirección este-oeste a lo largo de 491 km aproximadamente, 
+                desde el cabo de Creus en el mar Mediterráneo hasta su unión con la cordillera Cantábrica, donde se ha establecido 
+                la falla de Pamplona como su límite convencional geológico, no existiendo interrupción geográfica entre ambas 
+                formaciones. En su parte central tiene una anchura de unos 150 km.<br>Entre las casi 200 especies animales que 
+                sobreviven en la cordillera, destaca sobre todas la presencia del mítico oso pardo (Ursus arctos arctos), 
+                el cual, aún perseguido y esquilmado, parece recuperarse muy lentamente de su declive.<br>La flora de los Pirineos 
+                incluye alrededor de 4500 especies, de las que 160 son especies endémicas, como la coronilla de rey 
+                (Saxifraga longifolia), la aguileña de los Pirineos (Aquilegia pyrenaica) y el cardo blanco (Eryngium bourgatii).</p>
+        </article>
+        <article>
+            <h2 id="picosEuropa">Picos de Europa</h2>
+            <img
+                src="./picosEuropa.jpg"
+                alt="Picos de Europa"
+                style="width:300px; height:auto; float:right; margin-right:30px; margin-bottom:30px;margin-left:30px;">
+            <p>Los Picos de Europa son un macizo montañoso localizado en el norte de España que pertenece a la parte central 
+                de la cordillera Cantábrica. Aunque no es muy extenso, su cercanía al mar hace que sea pródigo en accidentes 
+                geográficos de gran interés. En la actualidad el parque nacional de los Picos de Europa constituye el segundo 
+                parque nacional más visitado de España, después del parque nacional del Teide (Tenerife).<br>La fauna presente 
+                en los Picos de Europa destaca el rebeco cantábrico (Rupricapra pyrenaica parva).<br>La escasa distancia de los Picos 
+                de Europa a la costa, de aproximadamente 30 kilómetros, permite que en ellos se desarrollen especies vegetales tanto 
+                atlánticas como mediterráneas.</p>
+        </article>
+        <article>
+            <h2 id="ordesaMontePerdido">Parque Nacional de Ordesa y Monte Perdido</h2>
+            <img
+                src="./ordesa.jpg"
+                alt="Ordesa y Monte Perdido"
+                style="width:300px; height:auto; float:right; margin-right:30px; margin-bottom:30px;margin-left:30px;">
+            <p>El parque nacional de Ordesa y Monte Perdido es un espacio natural protegido español ubicado en el Pirineo oscense, 
+                íntegramente en la comarca del Sobrarbe, situada en la provincia aragonesa de Huesca. Su superficie se reparte entre 
+                los términos municipales de Broto, Bielsa, Fanlo, Puértolas, Tella-Sin y Torla-Ordesa. Recibe una media de más de 
+                600 000 visitantes al año. Su superficie ocupa 15 608 ha y la zona de protección periférica cuenta con 19 679 ha. 
+                Su altitud oscila entre los 700 m s. n. m. en el río Bellós y los 3348 m s. n. m. del Monte Perdido. Es el segundo 
+                parque nacional más antiguo de España. <br>Acoge una variada fauna fruto de los diferentes hábitats que alberga y 
+                de su condición fronteriza entre la Europa Continental y la Mediterránea. <br>La flora del parque consta de 1400 
+                especies, lo que supone casi el 45 % de las plantas del Pirineo aragonés, de las que 83 son plantas exclusivas del Pirineo.</p>
+        </article>
+        <article>
+            <h2 id="monfrague">Parque Nacional de Monfragüe</h2>
+            <img
+                src="./monfrague.jpg"
+                alt="Monfragüe"
+                style="width:300px; height:auto; float:right; margin-right:30px; margin-bottom:30px;margin-left:30px;">
+            <p>El parque nacional de Monfragüe es un espacio natural protegido español de la provincia de Cáceres, en la comunidad 
+                autónoma de Extremadura. Atraviesan el parque dos ríos, el Tajo y el Tiétar. Se declaró parque natural el 4 de abril 
+                de 1979 y parque nacional el 2 de marzo de 2007. <br>En el parque crían más de 200 especies de vertebrados, otras 
+                muchas hibernan o pueden verse en paso durante la migración a otras latitudes. Las aves son el grupo de vertebrados 
+                con mayor abundancia de especies e individuos, destacando el buitre negro (Aegypius monachus), con 286 parejas. 
+                <br>En la flora encontramos las dehesas con encinas (Quercus rotundifolia), alcornoques (Quercus suber) y 
+                quejigos (Quercus faginea subsp broteroi).</p>
+        </article>
+        <article>
+            <h2 id="aigüestortesSanMauricio">Parque Nacional de Aigüestortes y Lago de San Mauricio</h2>
+            <img
+                src="./aiguestortes.jpg"
+                alt="Aigüestortes y Lago de San Mauricio"
+                style="width:300px; height:auto; float:right; margin-right:30px; margin-bottom:30px;margin-left:30px;">
+            <p>El Parque Nacional de Aigüestortes y Lago de San Mauricio es un espacio natural protegido español creado en 1955 
+                en la provincia de Lérida. Se trata del único declarado parque nacional en la comunidad autónoma de Cataluña. 
+                Está situado en la parte central de los Pirineos repartido entre cuatro comarcas pirenaicas: la Alta Ribagorza, 
+                el Pallars Sobirá, el Pallars Jussá y el Valle de Arán, en la provincia de Lérida, abarcando, en su parte central, 
+                territorio de los términos municipales de Espot y Valle de Bohí. Presenta dos áreas: la oriental, de clima continental 
+                y regada por los afluentes del Noguera Pallaresa, que alimentan el lago de San Mauricio, y la occidental 
+                (Aiguas Tortas), de clima atlántico de alta montaña y bañada por los tributarios del Noguera Ribagorzana. 
+                <br> La fauna del parque, aunque es muy interesante, se comporta discretamente y es difícil de observar. 
+                Aproximadamente hay unas 220 especies de vertebrados, de las que casi dos terceras partes son aves. 
+                Cabe destacar la presencia del urogallo, el águila real, el quebrantahuesos, el buitre leonado, la 
+                perdiz nival, el pito negro o el treparriscos. <br> En las partes bajas de las montañas, en el piso montano 
+                hasta unos 1500 m, se encuentran mayoritariamente bosques caducifolios con roble pubescente, fresno, haya y avellano. 
+                Más arriba, de 1500 m hasta encima de los 2000 m, comienza el dominio de los pinares de pino negro. En los pastos 
+                alpinos, por encima de los 2300 m, ya no existen los bosques pero se pueden encontrar numerosas especies de la 
+                flora de alta montaña, por ejemplo la genciana alpina.</p>
+        </article>
+        <article>
+            <h2 id="redParquesNacionales">Red de Parques Nacionales</h2>
+            <img src="redPPNN.png" 
+            alt="Red de Parques Nacionales"
+            style="width:100px; height:auto; float:right; margin-right:30px; margin-bottom:30px;margin-left:30px;">
+            <p>La Red de Parques Nacionales es un sistema integrado para la protección y gestión de una selección 
+                de las mejores muestras del Patrimonio Natural Español. Esta conformada por los Parques Nacionales que la 
+                integran, el marco normativo, los medios materiales y humanos, las instituciones y el sistema de relaciones 
+                necesario para su funcionamiento.</p>
+        </article>
+        <button type="button" onclick="location.href='#header'">Volver al Inicio</button>
+    </div>
+    <footer>
+        <div class="footerLeft">
+            <nav>
+                <a href="https://www.google.com" target="_blank">Google</a>
+                <a href="https://www.yahoo.com" target="_blank">Yahoo</a>
+                <a href="https://www.bing.com" target="_blank">Bing</a>
+                <a href="https://www.duckduckgo.com" target="_blank">DuckDuckGo</a>
+                <a href="https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales.html" target="_blank">Red de Parques Nacionales</a>
+            </nav>
+        </div>
+        <div class="footerRight">
+            <h4>Realizado por María Ángeles Gómez</h4>
+        </div>
+    </footer>
+</body>
+</html>

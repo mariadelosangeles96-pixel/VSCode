@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla Periódica</title>
+    <Style>
+        /*1.Grid con 18 columnas y nombres de las filas (start-end)*/
+        #tabla-periodica{
+            display: grid;
+            grid-template-columns: repeat(18, 1fr);
+            grid-template-rows: repeat(7, 1fr)
+                                [separator-start] 0.5fr
+                                [separator-end lantanidos-start] 1fr
+                                [lantanidos-end actinidos-start] 1fr
+                                [actinidos-end];
+            gap: 2px;
+            list-style: none;
+            counter-reset: nAtomico;
+        }
+        /*2.Darle aspecto a cada elemento de la tabla*/
+        #tabla-periodica > li{
+            background-color:blanchedalmond;
+            text-align: center;
+            padding: 10px 4px;
+        }
+        /*3.Numerar los elementos -> número atómico*/
+        #tabla-periodica li::before{
+            content: counter(nAtomico);
+            counter-increment: nAtomico;
+            font-feature-settings:'frac';
+        }
+        /*4.Mostrar los títulos detrás de cada elemento*/
+        #tabla-periodica li::after{
+            content: attr(title);
+            display: block;
+            font-size: 0.7em;
+        }
+        /*5.Mover el Helio a la columna 18*/
+        #tabla-periodica > li:nth-of-type(2){
+            grid-column: 18;
+        }
+        /*6.Mover el Boro y sgtes y Aluminio y sgtes a partir de la columna 13*/
+        #tabla-periodica > li:nth-of-type(5), #tabla-periodica > li:nth-of-type(13){
+            grid-column: 13;
+        }
+        /*7.Sacar los lantánidos (57 a 71) a su fila (58 – 71)
+        Y Actínidos (89 – 103 a su fila --> en el grid ponemos las filas (rows)*/
+        #tabla-periodica > li:nth-of-type(n+58):nth-of-type(-n+71){
+            grid-row: lantanidos-start/lantanidos-end;
+        }
+        #tabla-periodica > li:nth-of-type(n+90):nth-of-type(-n+103){
+            grid-row: actinidos-start/actinidos-end;
+        }
+        /*8.Colocarlos esos dos grupos a partir de la 4ª columna*/
+        #tabla-periodica::after{
+            content: '';
+            grid-row: lantanidos/actinidos;
+            grid-column: 1/4;
+        }
+        /*9.Darle color a cada familia de elementos (Alcalinos, Alcalinotérreos, Carbonoides,…)*/
+        #tabla-periodica li:nth-of-type(1), #tabla-periodica li:nth-of-type(6), #tabla-periodica li:nth-of-type(7), #tabla-periodica li:nth-of-type(8), 
+        #tabla-periodica li:nth-of-type(15), #tabla-periodica li:nth-of-type(16), #tabla-periodica li:nth-of-type(34){
+            background-color: plum;
+        }
+        #tabla-periodica li:nth-of-type(3), #tabla-periodica li:nth-of-type(11), #tabla-periodica li:nth-of-type(19), #tabla-periodica li:nth-of-type(37), 
+        #tabla-periodica li:nth-of-type(55), #tabla-periodica li:nth-of-type(87){
+            background-color:lightcoral;
+        }
+        #tabla-periodica li:nth-of-type(4), #tabla-periodica li:nth-of-type(12), #tabla-periodica li:nth-of-type(20), #tabla-periodica li:nth-of-type(38), 
+        #tabla-periodica li:nth-of-type(56), #tabla-periodica li:nth-of-type(88){
+            background-color:rgb(245, 176, 107);
+        }
+        #tabla-periodica li:nth-of-type(n+58):nth-of-type(-n+71){
+            background-color:yellowgreen;
+        }
+        #tabla-periodica li:nth-of-type(n+90):nth-of-type(-n+103){
+            background-color:palegreen;
+        }
+        #tabla-periodica li:nth-of-type(2), #tabla-periodica li:nth-of-type(10), #tabla-periodica li:nth-of-type(18), 
+        #tabla-periodica li:nth-of-type(36), #tabla-periodica li:nth-of-type(54), #tabla-periodica li:nth-of-type(86), 
+        #tabla-periodica li:nth-of-type(118){
+            background-color:lightblue;
+        }
+        #tabla-periodica li:nth-of-type(13), #tabla-periodica li:nth-of-type(31), #tabla-periodica li:nth-of-type(49), 
+        #tabla-periodica li:nth-of-type(50), #tabla-periodica li:nth-of-type(81), #tabla-periodica li:nth-of-type(82), 
+        #tabla-periodica li:nth-of-type(83), #tabla-periodica li:nth-of-type(113), #tabla-periodica li:nth-of-type(114), 
+        #tabla-periodica li:nth-of-type(115), #tabla-periodica li:nth-of-type(116){
+            background-color:gold;
+        }
+        #tabla-periodica li:nth-of-type(5), #tabla-periodica li:nth-of-type(14), #tabla-periodica li:nth-of-type(32), 
+        #tabla-periodica li:nth-of-type(33), #tabla-periodica li:nth-of-type(51), #tabla-periodica li:nth-of-type(52), 
+        #tabla-periodica li:nth-of-type(84){
+            background-color:lawngreen;
+        }
+        #tabla-periodica li:nth-of-type(9), #tabla-periodica li:nth-of-type(17), #tabla-periodica li:nth-of-type(35), 
+        #tabla-periodica li:nth-of-type(53), #tabla-periodica li:nth-of-type(85), #tabla-periodica li:nth-of-type(117){
+            background-color:hotpink;
+        }
+
+        body{
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            margin-right: 40px;
+        }
+        h1{
+            color:rebeccapurple;
+            text-align: center;
+        }
+    </Style>
+</head>
+<body>
+    <h1>Tabla Periódica</h1>
+    <div>
+        <ol id="tabla-periodica">
+            <li title="Hidrogeno">H</li>
+            <li title="Helio">He</li>
+            <li title="Litio">Li</li>
+            <li title="Berilio">Be</li>
+            <li title="Boro">B</li>
+            <li title="Carbon">C</li>
+            <li title="Nitrogeno">N</li>
+            <li title="Oxigeno">O</li>
+            <li title="Fluor">F</li>
+            <li title="Neon">Ne</li>
+            <li title="Sodio">Na</li>
+            <li title="Magnesio">Mg</li>
+            <li title="Aluminio">Al</li>
+            <li title="Silicio">Si</li>
+            <li title="Fosforo">P</li>
+            <li title="Azufre">S</li>
+            <li title="Cloro">Cl</li>
+            <li title="Argon">Ar</li>
+            <li title="Potasio">K</li>
+            <li title="Calcio">Ca</li>
+            <li title="Escandio">Sc</li>
+            <li title="Titanio">Ti</li>
+            <li title="Vanadio">V</li>
+            <li title="Cromo">Cr</li>
+            <li title="Manganeso">Mn</li>
+            <li title="Hierro">Fe</li>
+            <li title="Cobalto">Co</li>
+            <li title="Niquel">Ni</li>
+            <li title="Cobre">Cu</li>
+            <li title="Zinc">Zn</li>
+            <li title="Galio">Ga</li>
+            <li title="Germanio">Ge</li>
+            <li title="Arsenico">As</li>
+            <li title="Selenio">Se</li>
+            <li title="Bromo">Br</li>
+            <li title="Kripton">Kr</li>
+            <li title="Rubidio">Rb</li>
+            <li title="Estroncio">Sr</li>
+            <li title="Itrio">Y</li>
+            <li title="Zirconio">Zr</li>
+            <li title="Niobio">Nb</li>
+            <li title="Molibdeno">Mo</li>
+            <li title="Tecnecio">Tc</li>
+            <li title="Rutenio">Ru</li>
+            <li title="Rodio">Rh</li>
+            <li title="Paladio">Pd</li>
+            <li title="Plata">Ag</li>
+            <li title="Cadmio">Cd</li>
+            <li title="Indio">In</li>
+            <li title="Estaño">Sn</li>
+            <li title="Antimonio">Sb</li>
+            <li title="Telurio">Te</li>
+            <li title="Yodo">I</li>
+            <li title="Xenon">Xe</li>
+            <li title="Cesio">Cs</li>
+            <li title="Bario">Ba</li>
+            <li title="Lantano">La</li>
+            <li title="Cerio">Ce</li>
+            <li title="Praseodimio">Pr</li>
+            <li title="Neodimio">Nd</li>
+            <li title="Promethio">Pm</li>
+            <li title="Samario">Sm</li>
+            <li title="Europio">Eu</li>
+            <li title="Gadolinio">Gd</li>
+            <li title="Terbio">Tb</li>
+            <li title="Disprosio">Dy</li>
+            <li title="Holmio">Ho</li>
+            <li title="Erbio">Er</li>
+            <li title="Tulio">Tm</li>
+            <li title="Iterbio">Yb</li>
+            <li title="Lutecio">Lu</li>
+            <li title="Hafnio">Hf</li>
+            <li title="Tantalio">Ta</li>
+            <li title="Wolframio">W</li>
+            <li title="Renio">Re</li>
+            <li title="Osmio">Os</li>
+            <li title="Iridio">Ir</li>
+            <li title="Platino">Pt</li>
+            <li title="Oro">Au</li>
+            <li title="Mercurio">Hg</li>
+            <li title="Talio">Tl</li>
+            <li title="Plomo">Pb</li>
+            <li title="Bismuto">Bi</li>
+            <li title="Polonio">Po</li>
+            <li title="Astato">At</li>
+            <li title="Radon">Rn</li>
+            <li title="Francio">Fr</li>
+            <li title="Radio">Ra</li>
+            <li title="Actinio">Ac</li>
+            <li title="Torio">Th</li>
+            <li title="Protactinio">Pa</li>
+            <li title="Uranio">U</li>
+            <li title="Neptunio">Np</li>
+            <li title="Plutonio">Pu</li>
+            <li title="Americio">Am</li>
+            <li title="Curio">Cm</li>
+            <li title="Berkelio">Bk</li>
+            <li title="Californio">Cf</li>
+            <li title="Einstenio">Es</li>
+            <li title="Fermio">Fm</li>
+            <li title="Mendelevio">Md</li>
+            <li title="Nobelio">No</li>
+            <li title="Laurencio">Lr</li>
+            <li title="Rutherfordio">Rf</li>
+            <li title="Dubnio">Db</li>
+            <li title="Seaborgio">Sg</li>
+            <li title="Bohrio">Bh</li>
+            <li title="Hassio">Hs</li>
+            <li title="Meitnerio">Mt</li>
+            <li title="Darmstatio">Ds</li>
+            <li title="Roentgenio">Rg</li>
+            <li title="Copernicio">Cn</li>
+            <li title="Nihonio">Nh</li>
+            <li title="Flerovio">Fl</li>
+            <li title="Moscovio">Mc</li>
+            <li title="Livermorio">Lv</li>
+            <li title="Teneso">Ts</li>
+            <li title="Oganeson">Og</li>
+        </ol>
+    </div>
+</body>
+</html>

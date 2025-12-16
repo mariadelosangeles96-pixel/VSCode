@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+        #container{
+            display: grid;
+            grid-template-areas:". linea1"
+                                "texto ."
+                                ". linea2";
+            grid-template-columns: 1fr 3fr;
+            grid-template-rows: 2fr 1fr 2fr;
+            height: 100vh;
+        }
+
+        img{
+            border-radius: 20px;
+            width: 120px;
+            margin: 10px;
+        }
+
+        h1{
+            display: flex;
+            grid-area: texto;
+            font-size: 60px;
+            text-align: center;
+            margin: 0;
+        }
+
+        #linea1{
+            display: flex;
+            grid-area: linea1;
+            justify-content:center;
+            align-items: end;
+        }
+
+        #linea2{
+            display: flex;
+            grid-area: linea2;
+            justify-content: center ;
+            align-items: start;
+        }
+
+    </Style>
+</head>
+<body>
+        <div id="container">
+            <h1>Práctica de uso de grid</h1>
+            <div id="linea1">
+                <img src="img1.png" alt="split screen">
+                <img src="img2.png" alt="sidebar">
+                <img src="img3.png" alt="centering">
+                <img src="img4.png" alt="equal-height modules">
+                <img src="img5.png" alt="sticky footer">
+                <img src="img6.png" alt="hero cover">
+            </div>
+            <div id="linea2">
+                <img src="img7.png" alt="collection grid">
+                <img src="img8.png" alt="feature list">
+                <img src="img9.png" alt="holy grail">
+                <img src="img10.png" alt="fluid grid">
+                <img src="img11.png" alt="pricing table">
+                <img src="img12.png" alt="simple grids">
+            </div>
+        </div>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: antiquewhite;
+            padding: 20px;
+        }
+
+        #container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(3, 250px);
+            gap: 15px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        #container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        #cow {
+            grid-column: 1 / 2;
+            grid-row: 1 / 3;
+        }
+
+        #dog {
+            grid-column: 2 / 3;
+            grid-row: 1 / 2;
+        }
+
+        #goats {
+            grid-column: 3 / 5;
+            grid-row: 1 / 2;
+        }
+
+        #alpaca {
+            grid-column: 2 / 3;
+            grid-row: 2 / 4;
+        }
+
+        #pig {
+            grid-column: 3 / 4;
+            grid-row: 2 / 3;
+        }
+
+        #chicks {
+            grid-column: 4 / 5;
+            grid-row: 2 / 3;
+        }
+
+        #donkey {
+            grid-column: 1 / 2;
+            grid-row: 3 / 4;
+        }
+
+        #sheep {
+            grid-column: 3 / 5;
+            grid-row: 3 / 4;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <img id="cow" src="cow.jpg" alt="highland cow">
+        <img id="dog" src="dog.jpg" alt="dog">
+        <img id="goats" src="goats.jpg" alt="goats">
+        <img id="alpaca" src="alpaca.jpg" alt="alpaca">
+        <img id="pig" src="pig.jpg" alt="pig">
+        <img id="chicks" src="chicks.jpg" alt="chickens">
+        <img id="donkey" src="donkey.jpg" alt="donkey">
+        <img id="sheep" src="sheep.jpg" alt="valais sheep">
+    </div>
+</body>
+</html>

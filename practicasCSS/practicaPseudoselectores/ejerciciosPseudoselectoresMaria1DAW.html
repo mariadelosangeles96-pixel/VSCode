@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Ejercicios con Pseudoselectores</title>
+    <style>
+
+        table{
+            border-collapse: collapse;
+        }
+
+        td, th{
+            border: 3px solid rgb(53, 196, 96);
+            text-align:center;
+            padding: 10px;
+        }
+        .mates{
+            background-color:rgb(165, 16, 36);
+            color:white;
+        }
+
+        tbody tr td:first-child {
+            background-color: green;
+        }
+
+        tbody tr:nth-child(3) th {
+            background-color: yellow;
+        }
+
+        a:visited {
+            color: red;
+        }
+
+        a:link {
+            text-decoration: none;
+            color: green;
+        }
+
+        tr th:last-child:hover,
+        tr td:last-child:hover {
+            font-size: 200%;
+        }
+
+        thead th::first-letter {
+            font-size: 200%;
+        }
+
+        input:required {
+            border: 2px solid red;
+            padding: 5px;
+        }
+
+        label::after {
+            content: "*";
+            color: red;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <table>
+        <caption><a href="https://www.w3schools.com/css/css_pseudo_classes.asp" target="_blank">HORARIO DE CLASE CURSO 2020-2021</a></caption>
+        <thead>
+            <tr>
+                <th>HORAS</th>
+                <th>Lunes</th>
+                <th>Martes</th>
+                <th>Miércoles</th>
+                <th>Jueves</th>
+                <th>Viernes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>8:00</td>
+                <td rowspan="2" class="mates">Matemáticas</td>
+                <td>Lengua</td>
+                <td>Inglés</td>
+                <td colspan="2">Ciencias</td>
+            </tr>
+            <tr>
+                <td>9:00</td>
+                <td>Historia</td>
+                <td>Ciencias</td>
+                <td  class="mates">Matemáticas</td>
+                <td>Lengua</td>
+            </tr>
+            <tr>
+                <td>10:00</td>
+                <th colspan="5">RECREO</th>
+            </tr>
+            <tr>
+                <td>10:30</td>
+                <td>Inglés</td>
+                <td rowspan="2">Ciencias</td>
+                <td  class="mates">Matemáticas</td>
+                <td>Lengua</td>
+                <td>Historia</td>
+            </tr>
+            <tr>
+                <td>11:30</td>
+                <td>Historia</td>
+                <td>Ciencias</td>
+                <td  class="mates">Matemáticas</td>
+                <td>Inglés</td>
+            </tr>
+        </tbody>
+    </table>
+    <br>
+    <label for="email">Email</label>
+    <input type="email" name="correo" id="email" placeholder="Inserte email del destinatario" required><br><br>
+    <input type="submit" value="Enviar Horario">
+</body>
+
+</html>

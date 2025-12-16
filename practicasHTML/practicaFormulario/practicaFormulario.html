@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <h1>Bienvenido</h1><hr><br>
+    <form action="#" method="post" name="form1" id="fm1">
+        <fieldset>
+            <legend>Datos personales</legend>
+        <label for="nombre">Escribe tu nombre:</label>
+        <input type="text" name="nombre" id="nombre" size="20" maxlength="50" required>
+        <br><br>
+        <label for="mensaje">Mensaje:</label>
+        <input type="text" name="mensaje" id="mensaje" size="40" maxlength="100" placeholder="Escribe un mensaje" >
+        <br><br>
+        <input type="password" name="Contrasenia" placeholder="Introduce una contraseña (mínimo 8 caracteres)" size="40" maxlength="15" minlength="8" required>
+        <br><br>
+        Selecciona tu edad: <br>
+        <input type="radio" value="0-17" name="edad" id="menor"><label for="menor">0-17</label><br>
+        <input type="radio" value="18-" name="edad" id="mayor" checked><label for="mayor">18 o más</label><br><br>
+        Selecciona tu provincia: <br>
+        <input type="radio" value="ciudadreal" name="provincia" id="cr" checked><label for="cr">Ciudad Real</label><br>
+        <input type="radio" value="toledo" name="provincia" id="toledo"><label for="toledo">Toledo</label><br>
+        <input type="radio" value="albacete" name="provincia" id="albacete"><label for="albacete">Albacete</label><br>
+        <input type="radio" value="cuenca" name="provincia" id="cuenca"><label for="cuenca">Cuenca</label><br>
+        <input type="radio" value="guadalajara" name="provincia" id="guadalajara"><label for="guadalajara">Guadalajara</label><br>
+        </fieldset>
+        <br>
+        Módulos convalidados: <br>
+        <input type="checkbox" value="lm" name="convalida" id="lmsg"><label for="lmsg">Lenguaje de marcas y sistemas de gestión de información</label><br>
+        <input type="checkbox" value="prog" name="convalida" id="prog"><label for="prog">Programación</label><br>
+        <input type="checkbox" value="sisi" name="convalida" id="sisi"><label for="sisi">Sistemas informáticos</label><br>
+        <input type="checkbox" value="bbdd" name="convalida" id="bbdd"><label for="bbdd">Bases de datos</label><br><br>
+        <label for="ciclo">Indica en qué ciclo estás matriculado</label> <br>
+        <select name="ciclo" id="ciclo" multiple>
+            <option value="#" selected disabled>Elige un ciclo</option>
+            <option value="asir">ASIR</option>
+            <option value="dam">DAM</option>
+            <option value="daw">DAW</option>
+        </select>
+        <br><br>
+        <textarea name="comentario" cols="50" rows="10" maxlength="100" placeholder="Escribe tu comentario"></textarea>
+        <br><hr>
+        <label for="localidades">Introduce una población</label>
+        <input type="text" name="poblacion" id="localidades" list="poblacion" placeholder="Elige una población">
+        <datalist id="poblacion">
+            <option value="Valdepeñas">
+            <option value="Manzanares">
+            <option value="Moral de Calatrava">
+            <option value="Infantes">
+        </datalist>
+        <br><br>
+        <label for="satisfaccion">Grado de satisfacción con el curso</label> <br>
+        0<input type="range" name="rangoSatisfaccion" id="satisfaccion" max="10" min="0" oninput="valorRango.value=this.value">10
+        <br>
+        Valor seleccionado= <output name="valorRango" id="valorRango">5</output>
+        <br><br>
+        <input type="button" value="boton1" name="botonUno" onclick="window.close()">
+        <button type="button" onclick="alert('Sorpresa')">Boton 2</button>
+        <br><br>
+        <label for="color">Elige un color:</label>
+        <input type="color" name="color_preferido" id="color">
+        <br><br>
+
+        <label for="fecha">Selecciona una fecha:</label>
+        <input type="date" name="fecha_seleccionada" id="fecha">
+        <br><br>
+
+        <label for="fecha_hora">Selecciona fecha y hora:</label>
+        <input type="datetime-local" name="fecha_hora_local" id="fecha_hora">
+        <br><br>
+
+        <label for="email">Tu correo electrónico:</label>
+        <input type="email" name="correo" id="email" required placeholder="ejemplo@dominio.com">
+        <br><br>
+
+        <label for="mes">Selecciona un mes:</label>
+        <input type="month" name="mes_seleccionado" id="mes">
+        <br><br>
+
+        <label for="numero">Introduce un número (entre 1 y 100):</label>
+        <input type="number" name="cantidad" id="numero" min="1" max="100">
+        <br><br>
+
+        <label for="buscar">Buscar en el sitio:</label>
+        <input type="search" name="termino_busqueda" id="buscar" placeholder="Término a buscar">
+        <br><br>
+
+        <label for="telefono">Tu teléfono:</label>
+        <input type="tel" name="telefono_contacto" id="telefono" pattern="[0-9]{9}" placeholder="9 dígitos">
+        <br><br>
+
+        <label for="hora">Selecciona una hora:</label>
+        <input type="time" name="hora_seleccionada" id="hora">
+        <br><br>
+
+        <label for="url">Introduce una URL:</label>
+        <input type="url" name="sitio_web" id="url" placeholder="https://ejemplo.com">
+        <br><br>
+
+        <label for="semana">Selecciona una semana:</label>
+        <input type="week" name="semana_del_año" id="semana">
+        <br><hr>
+
+
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpiar">
+    </form>
+</body>
+</html>

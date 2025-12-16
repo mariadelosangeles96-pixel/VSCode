@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+        #dias, #grid{
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            grid-gap: 4px;
+        }
+        #grid{
+            counter-reset: ndia;
+        }
+        #grid li::before{
+            counter-increment: ndia;
+            content: counter(ndia);
+        }
+        #dias li{
+            background-color: mediumpurple;
+            color: white;
+            text-align: center;
+        }
+        #grid li{
+            border: 1px solid mediumpurple;
+            text-align: center;
+        }
+        /*#grid li:nth-of-type(1){    //para que empiece por un día concreto, miércoles en este caso
+            grid-column-start: 3;
+        }*/
+        #grid li:nth-of-type(6), li:nth-of-type(7), li:nth-of-type(13), li:nth-of-type(14), 
+        li:nth-of-type(20), li:nth-of-type(21), li:nth-of-type(27), li:nth-of-type(28){
+            background-color: lightpink;
+        }
+        #grid li:nth-of-type(6), li:nth-of-type(8), li:nth-of-type(25){
+            background-color: tomato;
+        }
+        #grid li:nth-of-type(n+22):nth-of-type(-n+31){
+            background-color:palegreen;
+        }
+
+    </Style>
+</head>
+<body>
+    <ul id="dias">
+        <li>LUNES</li>
+        <li>MARTES</li>
+        <li>MIÉRCOLES</li>
+        <li>JUEVES</li>
+        <li>VIERNES</li>
+        <li>SÁBADO</li>
+        <li>DOMINGO</li>
+    </ul>
+    <ul id="grid">
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ul>
+</body>
+</html>

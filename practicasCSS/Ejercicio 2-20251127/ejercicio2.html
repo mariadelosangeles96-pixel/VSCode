@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+        @font-face{
+            font-family: 'comicsans';
+            src: url(./COMIC.TTF);
+        }
+        *{
+            box-sizing: border-box;
+        }
+
+        body{
+            display: flex;
+            flex-direction: column;
+            background-color: #f5f5f5;
+            font-family: 'comicsans';
+        }
+
+        header{
+            display:inline-flex;
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        header h1{
+            width: 900px;
+            text-align: center;
+            font-size: 35px;
+            word-spacing: 30px;
+            color: maroon;
+        }
+
+        header img{
+            height: 75px;
+            align-content: space-between;
+            margin: 0px 50px;
+        }
+
+        section h1 {
+            float: left;
+            display: flex;
+            flex-wrap: wrap;
+            width: 30%;
+            font-size: 70px;
+            text-align: center;
+            padding: 30px 10px 30px 100px;
+            margin: 100px 20px;
+            color: tomato;
+        }
+
+        #container{
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0px 10px;
+            background: linear-gradient(to right, tomato, lightgreen) ;
+            height: 560px;
+            width: 60%;
+            align-content: center;
+            align-self: center;
+        }
+
+        #container img{
+            width: 190px;
+            margin: 0px 10px;
+        }
+
+        footer{
+            text-align: center;
+            color: maroon;
+            height: 50px;
+        }
+    </Style>
+</head>
+    <body>
+        <header>
+            <img src="logo.png" alt="logo ies gregorio prieto">
+            <h1>Desarrollo de Aplicaciones Web</h1>
+            <img src="logoLMSGI.png" alt="logo LMSGI">
+        </header>
+        <section>
+            <h1>Práctica de uso de flex</h1>
+            <div id="container">
+                <img src="img1.png" alt="split screen">
+                <img src="img2.png" alt="sidebar">
+                <img src="img3.png" alt="centering">
+                <img src="img4.png" alt="equal-height modules">
+                <img src="img5.png" alt="sticky footer">
+                <img src="img6.png" alt="hero cover">
+                <img src="img7.png" alt="collection grid">
+                <img src="img8.png" alt="feature list">
+                <img src="img9.png" alt="holy grail">
+                <img src="img10.png" alt="fluid grid">
+                <img src="img11.png" alt="pricing table">
+                <img src="img12.png" alt="simple grids">
+            </div>
+        </section>
+        <footer>
+            <h2>Curso 2025/26</h2>
+        </footer>
+    </body>
+</html>

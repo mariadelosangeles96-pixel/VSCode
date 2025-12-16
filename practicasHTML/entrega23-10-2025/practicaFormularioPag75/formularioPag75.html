@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Registro - Evento Tecnológico 2025</title>
+</head>
+<body>
+
+    <h1>Formulario de Registro - Evento Tecnológico 2025</h1>
+
+    <form action="#" method="post">
+
+        <fieldset style="width: 50%;">
+            <legend>Datos personales</legend>
+                <br>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre">
+                <br><br>
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email">
+                <br><br>
+                <label for="password">Contraseña:</label>
+                <input type="password" id="password" name="password">
+                <br><br>
+                <label for="color">Color favorito (para tu acreditación):</label>
+                <input type="color" id="color" name="color" value="#000000">
+        </fieldset>
+        <br><br>
+        <fieldset style="width: 50%;">
+            <legend>Preferencias del evento</legend>
+            <br>
+                <label>Tipo de participante:</label>
+                <br>
+                    <input type="radio" id="estudiante" name="tipo_participante" value="estudiante" checked>
+                    <label for="estudiante">Estudiante</label>
+                    <br>
+                    <input type="radio" id="profesional" name="tipo_participante" value="profesional">
+                    <label for="profesional">Profesional</label>
+            <br>
+                <label>Temas de interés:</label>
+                    <input type="checkbox" id="ia" name="intereses" value="IA">
+                    <label for="ia">Inteligencia Artificial</label><br>
+                    
+                    <input type="checkbox" id="web" name="intereses" value="Web">
+                    <label for="web">Desarrollo Web</label><br>
+
+                    <input type="checkbox" id="iot" name="intereses" value="IoT">
+                    <label for="iot">Internet de las Cosas</label>
+            <br>
+                <label for="experiencia">Nivel de experiencia (0 - 10):</label>
+                <input type="range" id="experiencia" name="experiencia" min="0" max="10" value="6" oninput="document.getElementById('exp_value').innerText = this.value">
+                <span id="exp_value">6</span>
+        </fieldset>
+        <br><br>
+        <fieldset style="width: 50%;">
+            <legend>Información adicional</legend>
+            <br>
+                <label for="pais">País:</label>
+                <select id="pais" name="pais">
+                    <option>Seleccione...</option>
+                    <option value="es">España</option>
+                    <option value="mx">México</option>
+                    </select>
+            <br><br>
+                <label for="logo">Sube tu foto o logo:</label>
+                <input type="file" id="logo" name="logo">
+            <br><br>
+                <label for="comentarios">Comentarios adicionales:</label>
+                <textarea id="comentarios" name="comentarios"></textarea>
+        </fieldset>
+        <br>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Borrar">
+            <input type="button" value="Info">
+
+    </form>
+
+</body>
+</html>

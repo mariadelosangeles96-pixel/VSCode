@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Inscripción</title>
+</head>
+<body>
+    <h1>Hoja de inscripción en los ciclos formativos de grado superior</h1><hr><br>
+    <form action="#" method="post" name="form1" id="fm1">
+        <fieldset>
+            <legend>Datos personales</legend>
+            <table>
+                <tr>
+                    <td><label for="nombre">Nombre:</label></td>
+                    <td><input type="text" name="nombre" id="nombre" size="20" maxlength="50" placeholder="Tu nombre" required></td>
+                    <td><label for="apellidos">Apellidos:</label></td>
+                    <td><input type="text" name="apellidos" id="apellidos" size="20" maxlength="50" placeholder="Tus apellidos" required></td>
+                    <td><label for="dni">DNI:</label></td>
+                    <td><input type="text" name="dni" id="dni" size="20" maxlength="9" placeholder="Tu DNI" required></td>
+                </tr>
+                <tr>
+                    <td><label for="localidad">Localidad de nacimiento:</label></td>
+                    <td><input type="text" name="localidad" id="localidad" size="20" maxlength="50" placeholder="Tu localidad" required></td>
+                    <td><label for="provincia">Provincia:</label></td>
+                    <td>
+                        <select name="provincia" id="provincia">
+                            <option value="#" selected disabled>Provincia:</option>
+                            <option value="ciudadreal">Ciudad Real</option>
+                            <option value="toledo">Toledo</option>
+                            <option value="albacete">Albacete</option>
+                            <option value="cuenca">Cuenca</option>
+                            <option value="guadalajara">Guadalajara</option>
+                        </select>
+                    </td>
+                    <td><label for="fecha">Fecha de nacimiento:</label></td>
+                    <td><input type="date" name="fecha_nacimiento" id="fecha" required></td>
+                </tr>
+                <tr>
+                    <td><label for="direccion">Dirección:</label></td>
+                    <td><input type="text" name="direccion" id="direccion" size="20" maxlength="100" placeholder="Tu dirección" required></td>
+                    <td><label for="cpostal">Código Postal:</label></td>
+                    <td colspan="3"><input type="text" name="cpostal" id="cpostal" size="20" maxlength="5" placeholder="Tu código postal"  required></td>
+                </tr>
+            </table>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Forma de acceso</legend>
+            <input type="radio" name="formaAcceso" id="directo" value="directo" required><label for="directo">Directo</label><br>
+            <div>
+            <input type="radio" name="directo" id="modalidad" value="modalidad"><label for="modalidad">Bachillerato Log Modalidad</label>
+            <input type="text" name="modalidad" id="modalidad2" list="modalidades">
+            <datalist id="modalidades">
+                <option value="ciencias">
+                <option value="humanidades">
+                <option value="ciencias sociales">
+                <option value="artes">
+            </datalist><br>
+            <input type="radio" name="directo" id="experimental" value="experimental"><label for="experimental">Experimental</label><br>
+            <input type="radio" name="directo" id="couOpcion" value="couOpcion"><label for="couOpcion">COU Opción</label>
+            <input type="text" name="couOpcion" id="couOpcion2"><br>
+            <input type="radio" name="directo" id="fp2" value="fp2"><label for="fp2">FP 2</label><br>
+            <input type="radio" name="directo" id="otros" value="otros"><label for="otros">Otros (especifique):</label>
+            <input type="text" name="otros" id="otros2"><br>
+            </div>
+            <input type="radio" name="formaAcceso" id="pruebaLibre" value="pruebaLibre"><label for="pruebaLibre">Prueba libre</label><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Documentos adjuntados</legend>
+            <input type="checkbox" name="documentos" id="fotocopiaDNI"><label for="fotocopiaDNI">Fotocopia DNI</label>
+            <input type="checkbox" name="documentos" id="certificado"><label for="certificado">Certificado Académico</label><br>
+            <input type="checkbox" name="documentos" id="otrosDocs"><label for="otrosDocs">Otros documentos (especifique)</label>
+            <input type="text" name="documentos" id="otrosDocumentos"><br>
+        </fieldset>
+        <br>
+        <input type="submit" value="Enviar Solicitud">
+        <input type="reset" value="Limpiar">
+    </form>
+</body>
+</html>

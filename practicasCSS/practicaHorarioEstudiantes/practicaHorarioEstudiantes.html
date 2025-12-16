@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horario GS-1DAW</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f7d9ff;
+            overflow-x: auto;
+            min-width: fit-content;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color:darkslategray;
+        }
+
+        .horario {
+            display: grid;
+            grid-template-columns: 100px repeat(5, 1fr);
+            gap: 2px;
+            background-color: #f7d9ff;
+            border: 2px solid #f7d9ff;
+        }
+
+        .horario > div {
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 70px;
+            border-radius: 10px;
+        }
+
+        .hora {
+            background-color:#f7d9ff;
+            color:darkslategray;
+            font-size: 14px;
+        }
+
+        .dia {
+            background-color: white;
+            color: darkslategray;
+            font-size: 16px;
+            border: 3px solid plum;
+            border-radius: 10px;
+            margin: 2px;
+        }
+
+        .recreo {
+            grid-column: 2 / 7;
+            background-color: white;
+            color: darkslategray;
+            font-size: 18px;
+            font-weight: bold;
+            border: 3px solid  plum;
+        }
+
+        .dasp {
+            background-color:rgb(198, 240, 254);
+            color: darkslategray;
+            border: 2px solid #58aaaf;
+        }
+
+        .prog {
+            background-color:rgb(189, 157, 255);
+            color: darkslategray;
+            border: 2px solid #9147ae;
+        }
+
+        .ipe {
+            background-color: gold;
+            color: darkslategray;
+            border: 2px solid #c7b125;
+        }
+
+        .pisa {
+            background-color:rgb(255, 139, 178);
+            color: darkslategray;
+            border: 2px solid #b7486b;
+        }
+
+        .ingles {
+            background-color: greenyellow;
+            color: darkslategray;
+            border: 2px solid #70d237;
+        }
+
+        .lmsg {
+            background-color:lightpink;
+            color: darkslategray;
+            border: 2px solid #fc75a9;
+        }
+
+        .bdd {
+            background-color:skyblue;
+            color: darkslategray;
+            border: 2px solid #6081b0;
+        }
+
+        .ende {
+            background-color:rgb(255, 193, 122);
+            color: darkslategray;
+            border: 2px solid #c98532;
+        }
+
+        .sisi {
+            background-color:palegreen;
+            color: darkslategray;
+            border: 2px solid #49cd5d;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            .horario{
+                grid-template-columns: 80px repeat(5, 1fr);
+                gap: 1px;
+            }
+
+            .horario > div {
+                padding: 10px 5px;
+                font-size: 12px;
+                min-height: 60px;
+            }
+
+            .dia {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Horario GS-1DAW</h1>
+        <div class="horario">
+            
+            <div class="hora"></div>
+            
+            <div class="dia">LUNES</div>
+            <div class="dia">MARTES</div>
+            <div class="dia">MIÉRCOLES</div>
+            <div class="dia">JUEVES</div>
+            <div class="dia">VIERNES</div>
+
+
+            <div class="hora">8:30</div>
+            <div class="dasp">DASP</div>
+            <div class="pisa">PISA</div>
+            <div class="sisi">SISI</div>
+            <div class="lmsg">LMSG</div>
+            <div class="prog">PROG</div>
+
+
+            <div class="hora">9:25</div>
+            <div class="dasp">DASP</div>
+            <div class="lmsg">LMSG</div>
+            <div class="sisi">SISI</div>
+            <div class="lmsg">LMSG</div>
+            <div class="prog">PROG</div>
+
+
+            <div class="hora">10:20</div>
+            <div class="prog">PROG</div>
+            <div class="bdd">BDD</div>
+            <div class="sisi">SISI</div>
+            <div class="sisi">SISI</div>
+            <div class="ende">ENDE</div>
+
+
+            <div class="hora">11:15</div>
+            <div class="recreo">RECREO</div>
+
+
+            <div class="hora">11:45</div>
+            <div class="prog">PROG</div>
+            <div class="bdd">BDD</div>
+            <div class="bdd">BDD</div>
+            <div class="sisi">SISI</div>
+            <div class="bdd">BDD</div>
+
+
+            <div class="hora">12:40</div>
+            <div class="ipe">IPE</div>
+            <div class="ende">ENDE</div>
+            <div class="prog">PROG</div>
+            <div class="ipe">IPE</div>
+            <div class="bdd">BDD</div>
+
+
+            <div class="hora">13:35</div>
+            <div class="pisa">PISA</div>
+            <div class="ingles">Inglés</div>
+            <div class="prog">PROG</div>
+            <div class="ipe">IPE</div>
+            <div class="ingles">Inglés</div>
+        </div>
+    </div>
+</body>
+</html>

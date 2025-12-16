@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+        #contenedor {
+            display: grid;
+            grid-template-areas: "header header header header"
+                                "sidebar content content content"
+                                "footer footer footer footer";
+            grid-template-columns: 1fr 3fr 3fr;
+            grid-template-rows: 1fr 5fr 1fr;
+            height: 100vh;
+        }
+
+        #header {
+            background-color: pink;
+            grid-area: header;
+        }
+
+        #sidebar {
+            background-color: rgb(225, 136, 166);
+            grid-area: sidebar;
+        }
+
+        #content {
+            background-color: plum;
+            grid-area: content;
+        }
+
+        #footer {
+            background-color: rgb(178, 229, 178);
+            grid-area: footer;
+        }
+
+        #menu > div {
+            background-color: lemonchiffon;
+        }
+
+        #menu > div:hover {
+            background-color: lightblue;
+        }
+    </Style>
+</head>
+
+<body>
+    <div id="contenedor">
+        <div id="header">HEADER</div>
+        <div id="sidebar">
+            <div id="menu">
+                <div>UNO</div>
+                <div>DOS</div>
+                <div>TRES</div>
+                <div>CUATRO</div>
+            </div>
+        </div>
+        <div id="content">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nihil nemo temporibus iste tempore
+            suscipit repudiandae nostrum minus ullam voluptatum eos aut excepturi, consectetur sed iure! A, deserunt
+            suscipit! Non, laboriosam?
+            Incidunt ab cum adipisci eaque impedit ad? Doloremque, soluta sit. Provident ex excepturi ipsam dignissimos
+            quis facilis, nesciunt at, aliquid harum illum eum quam earum rem consectetur natus repudiandae velit?
+            Autem quisquam esse sed tenetur laudantium minus aut quae, iste fugit dignissimos. Explicabo in facilis
+            voluptas aut enim incidunt quas, laudantium porro voluptatem voluptatibus quo itaque ipsam possimus commodi.
+            Quisquam.
+            Recusandae cupiditate quo ex provident aliquid, consequuntur obcaecati! Quod, quibusdam ipsam porro dolor
+            perspiciatis, voluptatem suscipit commodi optio sunt esse quisquam nulla quis repudiandae ducimus modi
+            provident sequi eius quae.
+            Tenetur, pariatur minima quibusdam sit nobis eaque deleniti, fugiat numquam nisi, unde esse officia
+            reprehenderit impedit similique assumenda quis exercitationem? Sunt, iste magni dolores quisquam in expedita
+            quaerat repellat repellendus!
+            Veritatis debitis deleniti deserunt enim, nesciunt facere sed est atque placeat facilis porro sapiente
+            aliquam quos dignissimos quo sequi voluptatibus a ducimus sint eaque obcaecati. Nobis odio accusantium
+            laborum assumenda?
+            Ipsum, impedit adipisci dicta ducimus consequuntur illum tenetur repudiandae dolor doloremque sequi corrupti
+            amet sapiente earum. Optio eaque reprehenderit ipsa saepe sequi ad eos laborum dicta. Ex tempore suscipit
+            odit!
+            Quia, atque animi? Rem, harum accusantium quo dignissimos minima ipsam neque quis ipsum amet. Quasi,
+            impedit. Suscipit ratione fuga eveniet in tempore ducimus molestiae impedit voluptatum nobis, sequi ex ad.
+            Eum numquam vel rerum excepturi officia maiores necessitatibus blanditiis voluptas. Eveniet ducimus eius
+            reprehenderit distinctio alias itaque eligendi iure numquam, sapiente cupiditate enim nulla ratione dolores
+            placeat iusto praesentium omnis.
+            Corrupti, molestiae facere fugit assumenda ipsum earum possimus est recusandae porro quis et praesentium.
+            Nisi exercitationem dolor in quod corporis, saepe suscipit eius consequatur, sit distinctio voluptatum
+            deserunt temporibus necessitatibus?</div>
+        <div id="footer">FOOTER</div>
+    </div>
+</body>
+
+</html>

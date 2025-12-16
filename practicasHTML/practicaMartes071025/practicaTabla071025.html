@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horario</title>
+    <style>
+        table {
+            border: 3px solid lavender;
+            width: 600px;
+            border-collapse: collapse;
+        }
+
+        caption {
+            border: 3px solid lavender;
+            background-color: lavender;
+        }
+
+        tbody td {
+            border: 3px solid pink;
+            border-collapse: collapse;
+            text-align: center;
+            padding: 10px;
+        }
+
+        thead {
+            background-color: pink;
+            border: 3px solid pink;
+        }
+
+        tfoot {
+            background-color: pink;
+            border-collapse: collapse;
+            border-spacing: 3px;
+            border: 3px solid pink;
+        }
+
+        tfoot th {
+            text-align: center;
+            padding: 3px;
+        }
+
+        tfoot td {
+            text-align: center;
+            background-color: #fbe3ff;
+            border: 2px solid white;
+            padding: 2px;
+        }
+
+        .DASP{
+            background-color: #ffee93;
+            color: black;
+        }
+
+        .PISA{
+            background-color: #ffc09f;
+            color: black;
+        }
+
+        .SISI{
+            background-color: #fcf5c7;
+            color: black;
+        }
+
+        .LMSG{
+            background-color: #a0ced9;
+            color: black;
+        }
+
+        .PROG{
+            background-color: #adf7b6;
+            color: black;
+        }
+
+        .BDD{
+            background-color: #9cf6f6;
+            color: black;
+        }
+
+        .ENDE{
+            background-color: #e69597;
+            color: black;
+        }
+
+        .IPE{
+            background-color: #ff7477;
+            color: black;
+        }
+
+        .IPCG{
+            background-color: #ceb5b7;
+            color: black;
+        }
+
+        .RECREO{
+            background-color: #fdffb6;
+            color: black;
+        }
+
+        .HORA{
+            background-color: #e9dcff;
+            color: black;
+        }
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <table>
+        <caption>GS - 1DAW</caption>
+        <thead>
+            <tr>
+                <th>Hora</th> <th>Lunes</th> <th>Martes</th> <th>Miércoles</th> <th>Jueves</th> <th>Viernes</th>
+            </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td class="HORA">8:30</td> <td rowspan="2" class="DASP">DASP</td> <td class="PISA">PISA</td> <td rowspan="3" class="SISI">SISI</td> <td rowspan="2" class="LMSG">LMSG</td> <td rowspan="2" class="PROG">PROG</td>
+        </tr>
+        <tr>
+            <td class="HORA">9:25</td> <td class="LMSG">LMSG</td>
+        </tr>
+        <tr>
+            <td class="HORA">10:20</td> <td class="PROG">PROG</td> <td class="BDD">BDD</td> <td class="SISI">SISI</td> <td class="ENDE">ENDE</td>
+        </tr>
+        <tr>
+            <td class="HORA">11:15</td> <td colspan="5" class="RECREO">RECREO</td>
+        </tr>
+        <tr>
+            <td class="HORA">11:45</td> <td class="PROG">PROG</td> <td class="BDD">BDD</td> <td class="BDD">BDD</td> <td class="SISI">SISI</td> <td rowspan="2" class="BDD">BDD</td>
+        </tr>
+        <tr>    
+            <td class="HORA">12:40</td> <td class="IPE">IPE</td> <td class="ENDE">ENDE</td> <td rowspan="2" class="PROG">PROG</td> <td rowspan="2" class="IPE">IPE</td>
+        </tr>
+        <tr>
+            <td class="HORA">13:35</td> <td class="PISA">PISA</td> <td class="IPCG">IPCG</td> <td class="IPCG">IPCG</td>
+        </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th colspan="3">Profesor</th> <th colspan="3">Módulo</th>
+            </tr>
+            <tr>
+                <td colspan="3">Ángel</td> <td colspan="3">DASP</td>
+            </tr>
+            <tr>
+                <td colspan="3">Antonio</td> <td colspan="3">SISI</td>
+            </tr> 
+            <tr>
+                <td colspan="3">Manuel</td> <td colspan="3">PROG</td>
+            </tr>
+            <tr>    
+                <td colspan="3">Trini</td> <td colspan="3">ENDE</td>
+            </tr>
+            <tr>
+                <td colspan="3">Damaris</td> <td colspan="3">IPCG</td>
+            </tr>
+            <tr>
+                <td colspan="3">Paula</td> <td colspan="3">LMSG</td>
+            </tr>
+            <tr>
+                <td colspan="3">Jesús</td> <td colspan="3">BDD</td>
+            </tr>   
+        </tfoot>
+    </table>
+</body>
+</html>

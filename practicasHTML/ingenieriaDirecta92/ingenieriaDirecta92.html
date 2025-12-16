@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla ingeniería directa</title>
+    <Style>
+        caption{
+            font-weight: bold;
+            padding: 3px;
+        }
+        table, td, th{
+            border: 2px solid black;
+            text-align: center;
+            border-collapse: collapse;
+            padding: 5px;
+        }
+    </Style>
+</head>
+<body>
+    <table>
+        <caption>Resumen de Ventas Trimestrales</caption>
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Enero</th>
+                <th>Febrero</th>
+                <th colspan="2">Marzo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Producto A</td>
+                <td>100</td>
+                <td>120</td>
+                <td>130</td>
+                <td rowspan="4">Resumen</td>
+            </tr>
+            <tr>
+                <td>Producto B</td>
+                <td>90</td>
+                <td>110</td>
+                <td>95</td>
+            </tr>
+            <tr>
+                <td>Producto C</td>
+                <td>80</td>
+                <td>105</td>
+                <td>100</td>
+            </tr>
+            <tr>
+                <td colspan="3">Totales Primer Trimestre</td>
+                <td>325</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="5">Informe generado el 15 de octubre de 2024</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

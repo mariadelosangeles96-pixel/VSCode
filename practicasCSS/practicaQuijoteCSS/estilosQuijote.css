@@ -1,0 +1,77 @@
+
+@font-face {
+        font-family: 'ITCBLKAD';
+        src: url(./ITCBLKAD.TTF);
+    }
+
+body {
+    background-color: burlywood;
+    background-image: url(./11488231.png), url(./D2115_198_929_1200.jpg);
+    background-size: 80%, cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    text-align: justify;
+    margin-top: 5%;
+    margin-right: 23%;
+    margin-left: 25%;
+    margin-bottom: 5%;
+    font-family: 'ITCBLKAD';
+}
+
+.texto {
+    text-indent: 5%;
+    font-size: x-large;
+    text-align: justify;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.img1 {
+    width: 300px;
+    float:right;
+    margin-right:30px;
+    margin-left:30px;
+    border: 5px;
+    border-radius: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: xx-large;
+}
+
+h2 {
+    text-align: center;
+    font-size: x-large;
+}
+
+hr {
+    background-color:peru;
+    border-width:0;
+    color:peru;
+    height:2px;
+    line-height:0;
+    text-align:left;
+    width:50%;
+}
+
+.enlace {
+    text-align: center;
+    font-size: x-large;
+}
+
+.scroll {
+    overflow: auto;
+    height: 570px;
+}
+
+a {
+    color: saddlebrown;
+    text-decoration: none;
+}
+
+a:hover {
+    color: peru;
+    text-decoration: underline;
+}
